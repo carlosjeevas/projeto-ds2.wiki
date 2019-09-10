@@ -1,0 +1,35 @@
+# XFARM
+
+## Objetivo
+
+Nossa empresa atua no segmento da pecuária. Trata-se de uma solução para gestão dos animais, com objetivo de reduzir custos, melhorar qualidade de vida e automatizar tarefas. 
+
+## Missão
+
+A XFARM tem a missão de se tornar a melhor empresa de gestão no segmento do agronegócio, buscando inovação com serenidade sempre satisfazendo os nossos clientes.
+
+## Visão
+
+Influenciar de forma positiva, a criação de animais. Visando alcançar os principais países. 
+
+## Produto/Serviço
+
+### XFARM vai facilitar a rotina de todos os responsáveis que cuidam dos animais.
+
+Nosso produto/serviço trata-se de um chip que consegue controlar a vida dos animais no campo, e envia relatórios detalhados sobre a saúde do animal através do nosso aplicativo.
+
+Nossas aplicações são desenvolvidas no modelo evolucionário. Como os algoritmos dessa área muda continuamente, são necessários alguns feedbacks do contratante para alcançarmos a perfeição.
+Dentro do modelo evolucionário utilizamos o modelo espiral, para uma melhor explicação, aqui esta uma imagem do modelo:  
+![](https://raw.githubusercontent.com/carlosjeevas/projeto-ds2/master/projeto.gif)
+
+Iniciamos pelo centro da espiral e prosseguimos no sentido horário. Os riscos são considerados à medida que cada evolução é realizada.
+
+## Visões
+
+Para melhorar a cada dia, qualquer empresa no mercado precisa entender o seu respectivo cliente, e a XFARM faz isso continuamente.
+
+### Visão Empresa.
+
+![Imagem do Caso de Uso](https://github.com/carlosjeevas/projeto-ds2/blob/master/WhatsApp%20Image%202019-09-10%20at%2010.10.51.jpeg?raw=true)
+
+Com este diagrama de caso de uso, conseguimos enxergar onde podemos focar para melhorar a nossa aplicação. Esse diagrama é um padrão para qualquer fazenda. Nosso objetivo é "enxugar" ou facilitar cada uma dessas funções. Por exemplo: O veterinário cuida da saúde e nutrição dos animais, com dados fornecidos pela aplicação essa tarefa vai ser facilitada. Outro exemplo, é o Cientista Rural, responsável em fazer melhorias genéticas e nutricionais, a implementação do aplicativo faz essa tarefa ser suprida dele.
