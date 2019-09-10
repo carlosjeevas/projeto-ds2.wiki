@@ -29,8 +29,7 @@ Iniciamos pelo centro da espiral e prosseguimos no sentido horário. Os riscos s
 Para melhorar a cada dia, qualquer empresa no mercado precisa entender o seu respectivo cliente, e a XFARM faz isso continuamente.
 
 ### Visão Empresa
-
-![](https://raw.githubusercontent.com/carlosjeevas/projeto-ds2/master/WhatsApp%20Image%202019-09-10%20at%2017.38.17.jpeg)
+![](https://raw.githubusercontent.com/carlosjeevas/projeto-ds2/master/%C3%ADndice.jpg)
 
 Com este diagrama de caso de uso, conseguimos enxergar onde podemos focar para melhorar a nossa aplicação. Esse diagrama é um padrão para qualquer fazenda. Nosso objetivo é "enxugar" ou facilitar cada uma dessas funções. Por exemplo: O veterinário cuida da saúde e nutrição dos animais, com dados fornecidos pela aplicação essa tarefa vai ser facilitada. Outro exemplo, é o Cientista Rural, responsável em fazer melhorias genéticas e nutricionais, a implementação do aplicativo faz essa tarefa ser suprida dele.
 
