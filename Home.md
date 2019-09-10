@@ -37,4 +37,4 @@ Com este diagrama de caso de uso, conseguimos enxergar onde podemos focar para m
 
 ![](https://raw.githubusercontent.com/carlosjeevas/projeto-ds2/master/Diagrama%20de%20classe%20-%20XFARM(1).jpeg)
 
-Com auxilio do caso de uso organizamos esse diagrama de domínio pensando em um organograma, assim conseguimos visualizar de forma clara onde fica o operacional partindo para o estratégico. Como a XFARM tem o objetivo de reduzir gastos e automatizar os serviços, começamos do operacional para obter um resultado mais satisfatório em pouco tempo.
+Com auxilio do caso de uso organizamos esse diagrama de domínio pensando em um organograma, assim conseguimos visualizar de forma clara onde fica o operacional partindo para o estratégico. Como a XFARM tem o objetivo de reduzir gastos e automatizar os serviços, começamos do operacional para obter um resultado satisfatório em pouco tempo.
