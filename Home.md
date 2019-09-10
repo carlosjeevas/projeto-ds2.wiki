@@ -30,6 +30,6 @@ Para melhorar a cada dia, qualquer empresa no mercado precisa entender o seu res
 
 ### Visão Empresa.
 
-![Imagem do Caso de Uso](https://github.com/carlosjeevas/projeto-ds2/blob/master/WhatsApp%20Image%202019-09-10%20at%2010.10.51.jpeg?raw=true)
+![](https://raw.githubusercontent.com/carlosjeevas/projeto-ds2/master/WhatsApp%20Image%202019-09-10%20at%2017.38.17.jpeg)
 
 Com este diagrama de caso de uso, conseguimos enxergar onde podemos focar para melhorar a nossa aplicação. Esse diagrama é um padrão para qualquer fazenda. Nosso objetivo é "enxugar" ou facilitar cada uma dessas funções. Por exemplo: O veterinário cuida da saúde e nutrição dos animais, com dados fornecidos pela aplicação essa tarefa vai ser facilitada. Outro exemplo, é o Cientista Rural, responsável em fazer melhorias genéticas e nutricionais, a implementação do aplicativo faz essa tarefa ser suprida dele.
