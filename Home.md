@@ -2,11 +2,11 @@
 
 ## Objetivo
 
-A XFARM atua no segmento da pecuária. Trata-se de uma solução para gestão dos animais, com objetivo de reduzir custos, melhorar a qualidade de vida e automatizar tarefas. 
+A XFARM atua no segmento da pecuária e traz uma solução para gestão dos animais, com objetivo de reduzir custos, melhorar a qualidade de vida e automatizar tarefas. 
 
 ## Missão
 
-Nossa empresa tem a missão de se tornar a melhor empresa de gestão no segmento do agronegócio, buscando inovação com serenidade sempre satisfazendo os nossos clientes.
+Nossa empresa tem a missão de se tornar a melhor empresa de gestão animal, buscando inovação para o ramo pecuário e  com serenidade sempre satisfazendo os nossos clientes.
 
 ## Visão
 
@@ -41,6 +41,6 @@ Com auxilio do caso de uso organizamos esse diagrama de domínio pensando em um 
 
 ### Visão Computação 
 
-![](https://github.com/carlosjeevas/projeto-ds2/blob/master/diagrama-pacotes.jpeg?raw=true)
+![Diagrama de pacotes](https://github.com/carlosjeevas/projeto-ds2/blob/master/diagrama-pacotes.jpeg?raw=true)
 
 Para ilustrar a arquitetura do nosso sistema, mostrando o agrupamento de suas classes, utilizamos o diagrama de pacotes. Aqui descrevemos os pacotes do sistema divididos em agrupamentos lógicos mostrando as dependências entre eles.
