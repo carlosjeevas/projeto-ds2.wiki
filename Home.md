@@ -36,7 +36,7 @@ Neste diagrama de caso de uso encontramos um padrão de como funciona uma fazend
 
 ![](https://raw.githubusercontent.com/carlosjeevas/projeto-ds2/master/Diagrama%20de%20classe%20-%20XFARM(1).jpeg)
 
-Com auxilio do caso de uso organizamos esse diagrama de domínio pensando em um organograma, assim conseguimos visualizar de forma clara onde fica o operacional partindo para o estratégico. Como a XFARM tem o objetivo de reduzir gastos e automatizar os serviços, começamos do operacional para obter um resultado satisfatório em pouco tempo.
+Com auxilio do caso de uso, organizamos esse diagrama de domínio para facilitar a nossa forma de visualizar o negócio, de onde são tiradas as informações necessárias para o funcionamento correto da nossa aplicação
 
 ### Visão Computação 
 
