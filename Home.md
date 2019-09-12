@@ -10,7 +10,11 @@ Nossa empresa tem a missão de se tornar a melhor empresa de gestão animal, bus
 
 ## Visão
 
-Alcançar os principais países do ramo pecuário para oferecer nossa solução. E influenciar, de forma positiva, a criação dos animais.  
+Alcançar os principais países do ramo pecuário para oferecer nossa solução. E influenciar, de forma positiva, a criação dos animais.
+
+## Organograma
+
+![](https://raw.githubusercontent.com/carlosjeevas/projeto-ds2/master/Exemplo%20de%20organograma.jpeg)  
 
 ## Produto/Serviço
 
@@ -33,8 +37,6 @@ Para melhorar a cada dia, a XFARM busca continuamente entender seu cliente, prop
 Neste diagrama de caso de uso encontramos um padrão de como funciona uma fazenda, conseguimos enxergar onde podemos focar para melhorar a nossa aplicação. Este diagrama é um padrão para qualquer fazenda. Nosso objetivo é "enxugar" ou facilitar cada uma dessas funções. Por exemplo: O veterinário cuida da saúde e nutrição dos animais, com dados fornecidos pela aplicação essa tarefa vai ser facilitada. Outro exemplo, é o Cientista Rural, responsável em fazer melhorias genéticas e nutricionais, a implementação do aplicativo faz essa tarefa ser suprida dele.
 
 ### Visão Informação
-
-![](https://raw.githubusercontent.com/carlosjeevas/projeto-ds2/master/Diagrama%20de%20classe%20-%20XFARM(1).jpeg)
 
 Com auxilio do caso de uso, organizamos esse diagrama de domínio para facilitar a nossa forma de visualizar o negócio, de onde são tiradas as informações necessárias para o funcionamento correto da nossa aplicação
 
