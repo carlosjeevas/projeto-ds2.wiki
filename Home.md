@@ -10,7 +10,7 @@ Nossa empresa tem a missão de se tornar a melhor empresa de gestão animal, bus
 
 ## Visão
 
-Alcançar os principais países do ramo pecuário para oferecer nossa solução. Influenciar, de forma positiva, a criação dos animais.
+Alcançar os principais países do ramo pecuário. Influenciar de forma positiva a criação dos animais.
 
 ## Organograma
 
@@ -20,9 +20,9 @@ Alcançar os principais países do ramo pecuário para oferecer nossa solução.
 
 ### A XFARM vai facilitar a rotina de todos os responsáveis que cuidam dos animais.
 
-Nosso produto/serviço trata-se de um dispositivo que monitora a vida dos animais no campo, enviando relatórios detalhados sobre a saúde do animal através do nosso aplicativo.
+Nosso produto/serviço trata-se de um dispositivo que monitora a vida dos animais no campo, enviando relatórios detalhados sobre a saúde e tudo que está relacionado com os animais, através do aplicativo.
 
-Nossas aplicações são desenvolvidas no modelo evolucionário. Como algoritmos dessa área mudam continuamente, são necessários alguns feedbacks do contratante para alcançarmos a perfeição, entregando, assim, um melhor produto a cada feedback.
+Nossas aplicações são desenvolvidas no modelo evolucionário. Como os algoritmos dessa área mudam continuamente, são necessários alguns feedbacks do contratante para alcançarmos a perfeição, entregando, assim, um produto melhor a cada feedback.
 Dentro do modelo evolucionário, utilizamos o modelo espiral abaixo:
 ![](https://raw.githubusercontent.com/carlosjeevas/projeto-ds2/master/projeto.gif)
 
@@ -31,14 +31,15 @@ Iniciamos pelo centro do espiral e prosseguimos em sentido horário. Os riscos s
 ## Visões
 
 Para melhorar a cada dia, a XFARM busca continuamente entender seu cliente, propondo assim as soluções mais coerentes e adequadas para o problema em questão.
+
 ### Visão Empresa
 ![](https://raw.githubusercontent.com/carlosjeevas/projeto-ds2/master/%C3%ADndice.jpg)
 
-Neste diagrama de caso de uso encontramos um padrão de como funciona uma fazenda, conseguimos enxergar onde podemos focar para melhorar a nossa aplicação. Este diagrama é um padrão para qualquer fazenda. Nosso objetivo é "enxugar" ou facilitar cada uma dessas funções. Por exemplo: O veterinário cuida da saúde e nutrição dos animais, com dados fornecidos pela aplicação essa tarefa vai ser facilitada. Outro exemplo, é o Cientista Rural, responsável em fazer melhorias genéticas e nutricionais, a implementação do aplicativo faz com que essa tarefa seja suprida dele.
+Neste diagrama de caso de uso encontramos um padrão de como funciona uma fazenda, conseguimos enxergar onde podemos focar para melhorar a nossa aplicação. Este diagrama é um padrão para qualquer fazenda. Nosso objetivo é facilitar cada uma dessas funções. Por exemplo: O veterinário cuida da saúde e nutrição dos animais, com dados fornecidos pela aplicação essa tarefa vai ser facilitada, assim o profissional ganha tempo, para que desempenhe outras tarefas.
 
 ### Visão Informação
 
-Com auxilio do caso de uso, organizamos esse diagrama de domínio para facilitar a nossa forma de visualizar o negócio, e ir mais a fundo. Nesse passo detalhamos a rotina da fazenda, e de onde são retirados os dados, facilitando a implementação para a aplicação. Com ajuda dessa diagrama vamos conseguir definir alguns papéis importantes, em futuros diagramas que são mais complexos.
+Com auxilio do caso de uso, organizamos esse diagrama de domínio para facilitar a nossa forma de visualizar o negócio, e ir mais a fundo. Nesse passo detalhamos a rotina da fazenda, e de onde são retirados os dados, facilitando a implementação para a aplicação, e também vamos conseguir definir alguns papéis importantes, em futuros diagramas que são mais complexos.
 
 
 ### Visão Computação 
