@@ -34,7 +34,7 @@ Para melhorar a cada dia, a XFARM busca continuamente entender seu cliente, prop
 ### Visão Empresa
 ![](https://raw.githubusercontent.com/carlosjeevas/projeto-ds2/master/%C3%ADndice.jpg)
 
-Neste diagrama de caso de uso encontramos um padrão de como funciona uma fazenda, conseguimos enxergar onde podemos focar para melhorar a nossa aplicação. Este diagrama é um padrão para qualquer fazenda. Nosso objetivo é "enxugar" ou facilitar cada uma dessas funções. Por exemplo: O veterinário cuida da saúde e nutrição dos animais, com dados fornecidos pela aplicação essa tarefa vai ser facilitada. Outro exemplo, é o Cientista Rural, responsável em fazer melhorias genéticas e nutricionais, a implementação do aplicativo faz essa tarefa ser suprida dele.
+Neste diagrama de caso de uso encontramos um padrão de como funciona uma fazenda, conseguimos enxergar onde podemos focar para melhorar a nossa aplicação. Este diagrama é um padrão para qualquer fazenda. Nosso objetivo é "enxugar" ou facilitar cada uma dessas funções. Por exemplo: O veterinário cuida da saúde e nutrição dos animais, com dados fornecidos pela aplicação essa tarefa vai ser facilitada. Outro exemplo, é o Cientista Rural, responsável em fazer melhorias genéticas e nutricionais, a implementação do aplicativo faz com que essa tarefa seja suprida dele.
 
 ### Visão Informação
 
