@@ -38,7 +38,8 @@ Neste diagrama de caso de uso encontramos um padrão de como funciona uma fazend
 
 ### Visão Informação
 
-Com auxilio do caso de uso, organizamos esse diagrama de domínio para facilitar a nossa forma de visualizar o negócio, de onde são tiradas as informações necessárias para o funcionamento correto da nossa aplicação
+Com auxilio do caso de uso, organizamos esse diagrama de domínio para facilitar a nossa forma de visualizar o negócio, e ir mais a fundo. Nesse passo detalhamos a rotina da fazenda, e de onde são retirados os dados, facilitando a implementação para a aplicação. Com ajuda dessa diagrama vamos conseguir definir alguns papéis importantes, em futuros diagramas que são mais complexos.
+
 
 ### Visão Computação 
 
