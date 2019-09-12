@@ -10,7 +10,7 @@ Nossa empresa tem a missão de se tornar a melhor empresa de gestão animal, bus
 
 ## Visão
 
-Alcançar os principais países do ramo pecuário para oferecer nossa solução. E influenciar, de forma positiva, a criação dos animais.
+Alcançar os principais países do ramo pecuário para oferecer nossa solução. Influenciar, de forma positiva, a criação dos animais.
 
 ## Organograma
 
