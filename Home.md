@@ -39,7 +39,7 @@ Neste diagrama de caso de uso encontramos um padrão de como funciona uma fazend
 
 ### Visão Informação
 
-![](https://github.com/carlosjeevas/projeto-ds2/blob/master/Diagrama%20de%20classe%20-%20XFARM.png?raw=true)
+![](https://github.com/carlosjeevas/projeto-ds2/blob/master/Diagrama%20de%20classe%20-%20XFARM.jpeg?raw=true)
 
 Com auxilio do caso de uso, organizamos esse diagrama de domínio para facilitar a nossa forma de visualizar o negócio, e ir mais a fundo. Nesse passo detalhamos a rotina da fazenda, e de onde são retirados os dados, facilitando a implementação para a aplicação, e também vamos conseguir definir alguns papéis importantes, em futuros diagramas que são mais complexos.
 
