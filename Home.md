@@ -33,7 +33,7 @@ Iniciamos pelo centro do espiral e prosseguimos em sentido horário. Os riscos s
 Para melhorar a cada dia, a XFARM busca continuamente entender seu cliente, propondo assim as soluções mais coerentes e adequadas para o problema em questão.
 
 ### Visão Empresa
-![](https://raw.githubusercontent.com/carlosjeevas/projeto-ds2/master/%C3%ADndice.jpg)
+![](https://github.com/carlosjeevas/projeto-ds2/blob/master/UML%20em%20branco.png?raw=true)
 
 Neste diagrama de caso de uso encontramos um padrão de como funciona uma fazenda, conseguimos enxergar onde podemos focar para melhorar a nossa aplicação. Este diagrama é um padrão para qualquer fazenda. Nosso objetivo é facilitar cada uma dessas funções. Por exemplo: O veterinário cuida da saúde e nutrição dos animais, com dados fornecidos pela aplicação essa tarefa vai ser facilitada, assim o profissional ganha tempo, para que desempenhe outras tarefas.
 
