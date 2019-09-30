@@ -205,6 +205,12 @@ O pedido de compra é encerrado.
 
 Neste diagrama de caso de uso encontramos um padrão de como funciona uma fazenda, conseguimos enxergar onde podemos focar para melhorar a nossa aplicação. Este diagrama é um padrão para qualquer fazenda. Nosso objetivo é facilitar cada uma dessas funções. Por exemplo: O veterinário cuida da saúde, com dados fornecidos pela aplicação essa tarefa vai ser facilitada, assim o profissional ganha tempo, para que desempenhe outras tarefas.
 
+### Protótipo de Telas
+
+![](https://github.com/carlosjeevas/projeto-ds2/blob/master/pro.png?raw=true)
+
+Está imagem representa o protótipo de pelo menos 3 casos de usos. A primeira imagem da esquerda para direita é a tela que o empregado rural vai utilizar quando for retirar leite e alimentar a vaca. A imagem do meio é a tela utilizada pelo administrador para registrar os animais. Por fim temos a terceira imagem que o empregado rural utiliza quando for Inspecionar a Fazenda.
+
 ### Visão Informação
 
 ![](https://github.com/carlosjeevas/projeto-ds2/blob/master/Diagrama%20de%20classe%20-%20XFARM%20(1).png?raw=true)
