@@ -234,6 +234,6 @@ Com auxilio do caso de uso, organizamos esse diagrama de domínio para facilitar
 
 ### Visão Computação 
 
-![Diagrama de pacotes](https://github.com/carlosjeevas/projeto-ds2/blob/master/diagrama-pacotes.jpeg?raw=true)
+![](https://github.com/carlosjeevas/projeto-ds2/blob/master/XFarm%20-%20Diagrama%20de%20Pacotes.png?raw=true)
 
 Para ilustrar a arquitetura do nosso sistema, mostrando o agrupamento de suas classes, utilizamos o diagrama de pacotes. Aqui descrevemos os pacotes do sistema divididos em agrupamentos lógicos mostrando as dependências entre eles.
