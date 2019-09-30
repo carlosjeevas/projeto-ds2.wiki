@@ -12,10 +12,6 @@ Nossa empresa tem a missão de se tornar a melhor empresa de gestão animal, bus
 
 Alcançar os principais países do ramo pecuário. Influenciar de forma positiva a criação dos animais.
 
-## Organograma
-
-![](https://raw.githubusercontent.com/carlosjeevas/projeto-ds2/master/Exemplo%20de%20organograma.jpeg)  
-
 ## Produto/Serviço
 
 ### A XFARM vai facilitar a rotina de todos os responsáveis que cuidam dos animais.
