@@ -53,16 +53,21 @@ Fluxo Principal
 4.	O sistema recebe as informações e monitora as atividades do empregado rural.
 
 Fluxo de exceção (1)
+
 Se o empregado rural não cumprir uma das responsabilidades, o sistema informa que houve pendências na rotina diária.
 
 Pós-Condição:
+
 As informações devem ser preenchidas, para que o empregado rural seja dispensado dessa responsabilidade.
 
 Alimentar gado – CSU02
 
 Sumário: O empregado rural usa o sistema para registro de alimentação do gado.
+
 Ator Principal: Empregado Rural
+
 Pré-Condição:  Possuir alimentos específicos em estoque.
+
 Fluxo Principal
 1.	O empregado rural prepara a alimentação de acordo com a dieta dos gados.
 2.	A dieta é fornecida pelo sistema.
@@ -70,9 +75,11 @@ Fluxo Principal
 4.	O sistema recebe as informações e monitora as atividades do empregado rural.
 
 Fluxo Alternativo (1)
+
 A alimentação pode mudar de acordo com a dieta.
 
 Fluxo de exceção (2)
+
 Se o empregado rural não cumprir uma das responsabilidades, o que sistema informa que houve pendências na rotina diária.
 
 Retirar Leite – CSU03
@@ -89,9 +96,11 @@ Fluxo Principal
 3.	O sistema recebe as informações e monitora as atividades do empregado rural.
 
 Fluxo Alternativo (1)
+
 Caso o empregado rural identifique mastite clínica, ele suspende a ordenha da respectiva vaca, e informa no sistema.
 
 Fluxo de exceção (2)
+
 Se o empregado rural não cumprir uma das responsabilidades, o que sistema informa que houve pendências na rotina diária.
 
 Cuidar da saúde do gado – CSU04
@@ -109,6 +118,7 @@ Fluxo Principal
 4.	O sistema recebe as informações e atualiza o estoque de remédios.
 
 Fluxo Alternativo (1)
+
 Caso o animal morra, o veterinário deve passar as informações ao sistema, para que o administrativo cancele o registro do animal.
 
 Administrar reprodução do gado – CSU05
@@ -126,9 +136,11 @@ Fluxo Principal
 4.	O sistema recebe as informações e atualiza o estoque e os registros.
 
 Fluxo Alternativo (1)
+
 Se o filhote ou a fêmea morrer o veterinário deve passar as informações para o sistema, para que o administrativo cancele o registro do animal.
 
 Pós-Condição:
+
 O filhote fica em observação por 48 horas para acompanhar o funcionamento da pulseira.
 
 Negociar produtos/animais – CSU06
@@ -145,6 +157,7 @@ Fluxo Principal
 3.	O sistema recebe as informações e atualiza as informações.
 
 Pós-Condição:
+
 O registro de animais vendidos não é cancelado, eles são salvos com as ultimas informações e o valor que foi vendido.
 
 Gerenciar fazenda – CSU07
@@ -162,6 +175,7 @@ Fluxo Principal
 4.	O sistema recebe as informações e atualiza as informações.
 
 Fluxo de exceção (1)
+
 Se o gerente da fazenda não der o feedback, o sistema informa que houve pendências.
 
 Registrar animais – CSU08
@@ -177,12 +191,15 @@ Fluxo Principal
 2.	O sistema recebe as informações e atualiza as informações.
 
 Fluxo Alternativo (1)
+
 Caso o cadastro esteja preenchido pelo veterinário, o administrador precisa apenas validar.
 
 Fluxo de exceção (2)
+
 Se o administrador deixar de preencher algum campo o sistema não permite que o registro seja finalizado.
 
 Pós-Condição:
+
 O animal ganha a pulseira inteligente e um número de registro.
 
 Comprar utilidades – CSU09
@@ -199,6 +216,7 @@ Fluxo Principal
 3.	O sistema recebe as informações e atualiza as informações.
 
 Pós-Condição:
+
 O pedido de compra é encerrado.
 
 ### Observações
