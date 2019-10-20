@@ -2,9 +2,9 @@
 
 # **Especificação de Caso de Uso:**
 
-## Retirar Leite – CSU03
+## Ordenhar vaca – CSU03
 
-**Sumário:** O empregado rural usa o sistema para criar o gado.
+**Sumário:** Permitir o empregado rural lançar informações recorrentes da lactação das vacas no sistema.
 
 **Ator Principal:** Empregado Rural
 
@@ -12,14 +12,38 @@
 
 ### Fluxo Principal
 
-O empregado rural faz a extração de leite.
-Verifica a quantidade de leite produzido por vaca, e abastece no registro de cada vaca.
-O sistema recebe as informações e monitora as atividades do empregado rural.
+**Ações do Ator**
 
-### Fluxo Alternativo
+1. Empregado rural informa o registro da vaca na tela de extração de leite.
+4. Empregado preenche o formulário e submete.
 
-Caso o empregado rural identifique mastite clínica, ele suspende a ordenha da respectiva vaca, e informa no sistema.
+**Ações do sistema**
 
-### Fluxo de exceção
+2. Sistema busca pelo registro informado um cadastro anterior.
+3. Sistema exibe um formulário de cadastro de extração leiteira (Quantidade de leite, Qualidade do leite).
+5. Sistema valida e armazena os dados da extração
 
-Se o empregado rural não cumprir uma das responsabilidades, o que sistema informa que houve pendências na rotina diária.
+### Fluxos Alternativos
+
+**Fluxo Alternativo – Passo 2 – Registro não encontrado**
+
+**Ações do Ator** 
+
+**Ações do sistema**
+
+2. Sistema informa que a vaca não está cadastrada.
+3. Sistema pede para o empregado rural entrar em contato com o suporte.
+4. Sistema permanece na tela de extração leiteira e limpa o campo de registro.
+
+**Fluxo Alternativo – Passo 5 – Dados Inválidos ou Não Informados**
+
+**Ações do Ator** 
+
+**Ações do sistema**
+
+5. Sistema informa que existem campos do formulário inconsistentes e os marca vermelho.
+6. Sistema continua no passo 4.
+
+# Protótipo de Telas
+
+![Extração de leite](https://github.com/carlosjeevas/projeto-ds2/blob/master/extracao-leite.png)
