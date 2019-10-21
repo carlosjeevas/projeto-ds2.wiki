@@ -6,16 +6,16 @@
 
 ## Casos de Registrar vacas
 
-Identificador 	        UC008
-Nome 	                Registrar vacas 
-Atores 	                Empregador Rural
-Sumário 	        Permitir o registro os animais por parte do Empregador Rural
-Complexidade 	        Alta 
+Identificador: UC008
+Nome: Registrar vacas 
+Atores:Empregador Rural   
+Sumário: Permitir o registro os animais por parte do Empregador Rural
+Complexidade: Alta 
 Regras de Negócio 	
-Pré-condições 	        Registros diários feitos pelo próprio Empregador Rural
+Pré-condições: Registros diários feitos pelo próprio Empregador Rural
 Pós-condição 	
-Pontos de Inclusão 	Não há 
-Pontos de Extensão 	Não há 
+Pontos de Inclusão: Não há 
+Pontos de Extensão: Não há 
 
 Fluxo Principal
 Ações do Ator	Ações do Sistema
