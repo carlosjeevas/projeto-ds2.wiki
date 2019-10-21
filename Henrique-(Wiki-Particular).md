@@ -19,18 +19,22 @@
 
 ### Fluxo Principal
 
-1. Empregado rural informa seu CPF e senha, para logar no sistema de registros de animais.	
-2. Sistema busca por cadastro informado pelo Empregado Rural. 
-3. Empregado loga no sistema.	
-4. Sistema valida e armazena os dados de login.
-5. Sistema exibe tela de registros dos animais. 
-6. Empregado rural faz a leitura do QR code que fica nas orelhas das vacas.
-7. Sistema faz o registro de contagem da vaca, data e verificação do estágio/situação da vaca.
-8. Empregado seleciona campo das vacas registradas por meio do QR Code, pelo próprio empregado, assim como detalhes no momento do registro.
-9. Sistema armazena os dados e gera um histórico do registro para uma futura análise do empregado rural.
+1. Empregado rural informa seu CPF e sua senha, para entrar no sistema de registros das vacas. 
+2. Sistema busca por login informado pelo Empregado Rural, na base de dados. 
+3. Empregado entra no sistema. 
+4. Sistema valida e armazena o horário de login. 
+5. Sistema exibe o registro da contagem total de vacas, a data de verificação do estágio/situação da vaca, local onde estava, batimento cardíaco a qual se encontrava, status de sono, cálculo de queima de calorias e quantidade de passos dados. 
+6. Empregado rural faz a análise dos dados captados pelo dispositivo que se encontra na orelha das vacas. 
+7. Empregado rural salva sua análise, e gera um relatório. 
+8. Sistema armazena os dados e gera um histórico do registro para uma futura análise do empregado rural. 
 
 ### Fluxos alternativos:
-* Fluxo Alternativo – Passo 1 – Login Inexistente
+* Fluxo Alternativo – Passo 1 – Usuário Inexistente
 
-1. Empregado rural se cadastra no sistema, para então poder logar.	
-2. Sistema exibe formulário de cadastramento do empregado (nome, sexo, data nascimento, nacionalidade, endereço residencial e comercial, profissão).
+1. Empregado rural informa seu CPF e sua senha, para entrar no sistema de registros das vacas. 
+2. Sistema busca por login informado pelo Empregado Rural, na base de dados.
+3. Sistema não localiza usuário informado. 
+4. Sistema exibe formulário de cadastramento do empregado (nome, sexo, data nascimento, nacionalidade, endereço residencial e comercial, profissão).
+5. Empregado rural se cadastra no sistema.	
+6. Sistema autentica cadastro e salva usuário.
+7. Empregado rural entra no sistema.
