@@ -1,5 +1,5 @@
 # **Caso de Uso:**
-
+![Diagrama de caso de uso](https://github.com/carlosjeevas/projeto-ds2/blob/master/caso-de-uso.jpeg)
 # **Especificação de Caso de Uso:**
 
 ## Ordenhar vaca – CSU03
