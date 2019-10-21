@@ -14,9 +14,9 @@
 
 **Ações do Ator**
 
-1.. Empregado rural informa o registro da vaca na tela de extração de leite.
+1. Empregado rural informa o registro da vaca na tela de extração de leite.
 
-4.. Empregado preenche o formulário e submete.
+4. Empregado preenche o formulário e submete.
 
 **Ações do sistema**
 
