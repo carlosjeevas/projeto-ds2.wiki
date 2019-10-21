@@ -14,14 +14,14 @@
 
 **Ações do Ator**
 
-1. Empregado rural informa o registro da vaca na tela de extração de leite.
-4. Empregado preenche o formulário e submete.
+1.. Empregado rural informa o registro da vaca na tela de extração de leite.
+4.. Empregado preenche o formulário e submete.
 
 **Ações do sistema**
 
-2. Sistema busca pelo registro informado um cadastro anterior.
-3. Sistema exibe um formulário de cadastro de extração leiteira (Quantidade de leite, Qualidade do leite).
-5. Sistema valida e armazena os dados da extração
+2.. Sistema busca pelo registro informado um cadastro anterior.
+3.. Sistema exibe um formulário de cadastro de extração leiteira (Quantidade de leite, Qualidade do leite).
+5.. Sistema valida e armazena os dados da extração
 
 ### Fluxos Alternativos
 
@@ -31,9 +31,9 @@
 
 **Ações do sistema**
 
-2. Sistema informa que a vaca não está cadastrada.
-3. Sistema pede para o empregado rural entrar em contato com o suporte.
-4. Sistema permanece na tela de extração leiteira e limpa o campo de registro.
+2.. Sistema informa que a vaca não está cadastrada.
+3.. Sistema pede para o empregado rural entrar em contato com o suporte.
+4.. Sistema permanece na tela de extração leiteira e limpa o campo de registro.
 
 **Fluxo Alternativo – Passo 5 – Dados Inválidos ou Não Informados**
 
@@ -43,6 +43,9 @@
 
 5. Sistema informa que existem campos do formulário inconsistentes e os marca vermelho.
 6. Sistema continua no passo 4.
+
+# Diagrama de classe de domínio
+![Diagrama de classe de domínio](https://github.com/carlosjeevas/projeto-ds2/blob/master/diagrama-de-classe-de-dominio.png)
 
 # Protótipo de Telas
 
