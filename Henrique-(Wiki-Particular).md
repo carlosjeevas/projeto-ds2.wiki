@@ -6,18 +6,18 @@
 
 ## Casos de Registrar vacas
 
-Identificador: UC008
-Nome: Registrar vacas 
-Atores:Empregador Rural   
-Sumário: Permitir o registro os animais por parte do Empregador Rural
-Complexidade: Alta 
-Regras de Negócio 	
-Pré-condições: Registros diários feitos pelo próprio Empregador Rural
-Pós-condição 	
-Pontos de Inclusão: Não há 
-Pontos de Extensão: Não há 
+### Identificador: UC008
+### Nome: Registrar vacas 
+### Atores: Empregador Rural   
+### Sumário: Permitir o registro os animais por parte do Empregador Rural
+### Complexidade: Alta 
+### Regras de Negócio 	
+### Pré-condições: Registros diários feitos pelo próprio Empregador Rural
+### Pós-condição 	
+### Pontos de Inclusão: Não há 
+### Pontos de Extensão: Não há 
 
-Fluxo Principal
+## Fluxo Principal
 Ações do Ator	Ações do Sistema
 
 1. Empregador rural informa seu CPF e senha, para logar no sistema de registros de animais.	
@@ -30,7 +30,7 @@ Ações do Ator	Ações do Sistema
 8. Empregador seleciona campo das vacas registradas por meio do QR Code, pelo próprio empregado, assim como detalhes no momento do registro.
 9. Sistema armazena os dados e gera um histórico do registro para uma futura análise do empregador rural.
 
-Fluxos alternativos:
+## Fluxos alternativos:
 Fluxo Alternativo – Passo 1 – Login Inexistente
 
 1.Empregador rural se cadastra no sistema, para então poder logar.	
