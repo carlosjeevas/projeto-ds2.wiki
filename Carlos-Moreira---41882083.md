@@ -51,8 +51,7 @@
 6. Sistema continua no passo 4.
 
 # Diagrama de classe de domínio
-![Diagrama de classe de domínio](https://github.com/carlosjeevas/projeto-ds2/blob/master/diagrama-de-classe-de-dominio.png)
-
+![](https://github.com/carlosjeevas/projeto-ds2/blob/master/diagrama-de-classe-de-dominio.png)
 # Protótipo de Telas
 
 ![Extração de leite](https://github.com/carlosjeevas/projeto-ds2/blob/master/extracao-leite.png)
