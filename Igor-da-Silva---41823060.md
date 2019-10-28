@@ -61,3 +61,7 @@ Fluxo Alternativo - Passo 9 - O empregado rural recusa.
 # Modelo de Classes de Domínio
 
 ![](https://raw.githubusercontent.com/igorsilva226/project/master/Diagrama%20de%20classe%20UML.png)
+
+# Diagrama de Sequência
+
+![](https://github.com/carlosjeevas/projeto-ds2/blob/master/Diagrama%20em%20branco%20(1).png?raw=true)
