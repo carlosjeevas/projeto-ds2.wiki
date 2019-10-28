@@ -52,6 +52,21 @@
 
 # Diagrama de classe de domínio
 ![](https://github.com/carlosjeevas/projeto-ds2/blob/master/diagrama-de-classe-de-dominio.png)
-# Protótipo de Telas
 
+# Protótipo de Telas
 ![Extração de leite](https://github.com/carlosjeevas/projeto-ds2/blob/master/extracao-leite.png)
+
+# Diagramas de sequências
+
+## Fluxo principal
+![](https://github.com/carlosjeevas/projeto-ds2/blob/master/diagrama-sequencia-extracao-leite-fluxo-padrao.png)
+
+## Fluxos alternativos
+
+### Vaca não cadastrada
+![](https://github.com/carlosjeevas/projeto-ds2/blob/master/diagrama-sequencia-extracao-leite-fluxo-alternativo-1.png)
+
+### Preenchimento incorreto
+![](https://github.com/carlosjeevas/projeto-ds2/blob/master/diagrama-sequencia-extracao-leite-fluxo-alternativo-2.png)
+
+# Modelo de Classes de Projeto
