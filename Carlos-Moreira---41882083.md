@@ -59,14 +59,14 @@
 # Diagramas de sequências
 
 ## Fluxo principal
-![](https://github.com/carlosjeevas/projeto-ds2/blob/master/diagrama-sequencia-extracao-leite-fluxo-padrao.png)
+![](https://github.com/carlosjeevas/projeto-ds2/blob/master/2diagrama-sequencia-extracao-leite-fluxo-padrao.png)
 
 ## Fluxos alternativos
 
 ### Vaca não cadastrada
-![](https://github.com/carlosjeevas/projeto-ds2/blob/master/diagrama-sequencia-extracao-leite-fluxo-alternativo-1.png)
+![](https://github.com/carlosjeevas/projeto-ds2/blob/master/2diagrama-sequencia-extracao-leite-fluxo-alternativo-1.png)
 
 ### Preenchimento incorreto
-![](https://github.com/carlosjeevas/projeto-ds2/blob/master/diagrama-sequencia-extracao-leite-fluxo-alternativo-2.png)
+![](https://github.com/carlosjeevas/projeto-ds2/blob/master/2diagrama-sequencia-extracao-leite-fluxo-alternativo-2.png)
 
 # Modelo de Classes de Projeto
