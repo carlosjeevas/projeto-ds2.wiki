@@ -64,8 +64,8 @@ Fluxo Alternativo - Passo 9 - O empregado rural recusa.
 
 # Diagrama de Sequência
 
-![](https://github.com/carlosjeevas/projeto-ds2/blob/master/Diagrama%20em%20branco%20(1).png?raw=true)
+![](https://github.com/igorsilva226/project/blob/master/Diagrama%20em%20branco%20(2).png?raw=true)
 
 # Diagrama de Classe de Projeto
 
-![](https://github.com/carlosjeevas/projeto-ds2/blob/master/Diagrama%20de%20classe%20UML%20(1).png?raw=true)
+![](https://github.com/igorsilva226/project/blob/master/Diagrama%20de%20classe%20UML%20(2).png?raw=true)
