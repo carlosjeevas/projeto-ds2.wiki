@@ -70,3 +70,4 @@
 ![](https://github.com/carlosjeevas/projeto-ds2/blob/master/2diagrama-sequencia-extracao-leite-fluxo-alternativo-2.png)
 
 # Modelo de Classes de Projeto
+![](https://github.com/carlosjeevas/projeto-ds2/blob/master/diagrama-classe-projeto.png)
