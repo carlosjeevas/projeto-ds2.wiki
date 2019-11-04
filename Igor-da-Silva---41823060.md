@@ -24,7 +24,7 @@ Pós-condição: O cronômetro para a próxima alimentação volta a rodar.
 
 1 - O empregado rural recebe o aviso e confirma.
  
-2 - A aplicação exibe as dietas por seção de gado.
+2 - A aplicação retorna as seções com as dietas separado por gado.
 
 3 - O empregado rural prepara a alimentação do gado, e da baixa na aplicação do que foi usado.
 
