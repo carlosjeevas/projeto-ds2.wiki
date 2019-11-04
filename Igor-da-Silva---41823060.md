@@ -15,34 +15,32 @@ Sumário: Controlar e administrar as refeições do gado.
 Complexidade: Baixa
 
 
-Pré-condições: Esperar o aviso do app.
+Pré-condições: Aceitar a requisição do sistema.
 
 Pós-condição: O cronômetro para a próxima alimentação volta a rodar.
 
 
 # Fluxo principal
 
-1 - A aplicação envia um aviso para o Empregado Rural.
-
-2 - O empregado rural recebe o aviso e confirma.
+1 - O empregado rural recebe o aviso e confirma.
  
-3 - A aplicação exibe as dietas por seção de gado.
+2 - A aplicação exibe as dietas por seção de gado.
 
-4 - O empregado rural prepara a alimentação do gado, e da baixa na aplicação do que foi usado.
+3 - O empregado rural prepara a alimentação do gado, e da baixa na aplicação do que foi usado.
 
-5 - A aplicação recebe as informações e retorna uma mensagem para confirmação.
+4 - A aplicação recebe as informações e retorna uma mensagem para confirmação.
 
-6 - O empregado rural confirma a mensagem.
+5 - O empregado rural confirma a mensagem.
 
-7 - A aplicação atualiza o estoque de comida.
+6 - A aplicação atualiza o estoque de comida.
 
-8 - O empregado rural registra o horário da alimentação na aplicação.
+7 - O empregado rural registra o horário da alimentação na aplicação.
 
-9 - A aplicação recebe o horário e retorna uma mensagem para confirmação.
+8 - A aplicação recebe o horário e retorna uma mensagem para confirmação.
 
-10 - O empregado rural confirma a mensagem.
+9 - O empregado rural confirma a mensagem.
 
-11 - A aplicação salva o horário e inicia o cronômetro para a próxima alimentação.
+10 - A aplicação salva o horário e inicia o cronômetro para a próxima alimentação.
 
 # Fluxos Alternativos
 
