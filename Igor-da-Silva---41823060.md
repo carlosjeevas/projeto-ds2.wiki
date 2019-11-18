@@ -46,7 +46,7 @@ Pós-condição: "A alimentação é registrada e o cronometro é liberado para 
 
 # Modelo de Classes de Domínio
 
-![](https://raw.githubusercontent.com/igorsilva226/project/master/Diagrama%20de%20classe%20UML.png)
+![](https://github.com/carlosjeevas/projeto-ds2/blob/master/Main.png?raw=true)
 
 # Diagrama de Sequência
 
