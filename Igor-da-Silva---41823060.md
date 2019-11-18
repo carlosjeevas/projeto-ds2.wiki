@@ -2,7 +2,7 @@
 # Igor da Silva - 41823060
 
 
-Caso de Alimentar o Gado -Visão Empregado Rural
+Caso de Uso Alimentar o Gado - Visão Empregado Rural
 
 Identificador: C01
 
@@ -15,42 +15,30 @@ Sumário: Controlar e administrar as refeições do gado.
 Complexidade: Baixa
 
 
-Pré-condições: Aceitar a requisição do sistema.
+Pré-condições: "O empregado rural recebe o aviso - sobre horário de alimentação."
 
-Pós-condição: O cronômetro para a próxima alimentação volta a rodar.
+Pós-condição: "A alimentação é registrada e o cronometro é liberado para o aviso da próxima refeição
 
 
 # Fluxo principal
 
-1 - O empregado rural recebe o aviso e confirma.
- 
-2 - A aplicação retorna as seções com as dietas separado por gado.
+1 - O Empregado Rural aceita o aviso do sistema.
 
-3 - O empregado rural prepara a alimentação do gado, e da baixa na aplicação do que foi usado.
+2 - O sistema recebe a confirmação, e retorna uma lista com as dietas para cada grupo de vaca(vacas em lactação, vacas prenha).
 
-4 - A aplicação recebe as informações e retorna uma mensagem para confirmação.
+3 - O empregado rural prepara a alimentação das vacas, e envia para o sistema o que foi usado.
 
-5 - O empregado rural confirma a mensagem.
+4 - O Sistema atualiza o estoque com as informações que foram passadas pelo empregado rural.
 
-6 - A aplicação atualiza o estoque de comida.
+5 - O empregado rural coloca o horário que acabou a alimentação, para ativar o cronometro que inicia a próxima alimentação.
 
-7 - O empregado rural registra o horário da alimentação na aplicação.
+6 - O sistema recebe o horário e ativa o cronometro, em seguida retorna uma requisição de usuário para finalizar a alimentação.
 
-8 - A aplicação recebe o horário e retorna uma mensagem para confirmação.
+7 - o empregado rural finaliza a alimentação, colocando o nome de usuário e confirmando.
 
-9 - O empregado rural confirma a mensagem.
+8 - O sistema recebe o nome do usuário e registra a alimentação com o nome do respectivo usuário.
 
-10 - A aplicação salva o horário e inicia o cronômetro para a próxima alimentação.
 
-# Fluxos Alternativos
-
-Fluxo Alternativo - Passo 9 - O empregado rural recusa.
-
-9.1 O Sistema não recebe o novo horário.
-
-9.2 O Sistema volta para a tela de alimentação.
-
-9.3 Volta para o passo 8. 
 
 # Protótipos
 
