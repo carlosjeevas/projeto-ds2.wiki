@@ -55,3 +55,25 @@ Pós-condição: "A alimentação é registrada e o cronometro é liberado para 
 # Diagrama de Classe de Projeto
 
 ![](https://github.com/igorsilva226/project/blob/master/Diagrama%20de%20classe%20UML%20(5).png?raw=true)
+
+
+
+/***
+<table class="tg">
+  <tr>
+    <th class="tg-yw4l"><b>Animals</b></th>
+    <th class="tg-yw4l"><b>Sports</b></th>
+    <th class="tg-yw4l"><b>Fruits</b></th>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">Cat</td>
+    <td class="tg-yw4l">Soccer</td>
+    <td class="tg-yw4l">Apple</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">Dog</td>
+    <td class="tg-yw4l">Basketball</td>
+    <td class="tg-yw4l">Orange</td>
+  </tr>
+</table>
+***/
