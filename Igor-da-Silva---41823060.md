@@ -26,7 +26,7 @@ Pós-condição: "A alimentação é registrada e o cronometro é liberado para 
 
 2 - O sistema recebe a confirmação, e retorna uma lista com as dietas para cada grupo de vaca(vacas em lactação, vacas prenha).
 
-3 - O empregado rural prepara a alimentação das vacas, e envia para o sistema o que foi usado.
+3 - O empregado rural prepara a alimentação das vacas, e envia para o sistema a quantidade de ingredientes que foi usado.
 
 4 - O Sistema atualiza o estoque com as informações que foram passadas pelo empregado rural.
 
