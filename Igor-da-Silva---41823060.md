@@ -50,7 +50,7 @@ Pós-condição: "A alimentação é registrada e o cronometro é liberado para 
 
 # Diagrama de Sequência
 
-![](https://github.com/igorsilva226/project/blob/master/Diagrama%20em%20branco%20(3).png?raw=true)
+![](https://github.com/carlosjeevas/projeto-ds2/blob/master/sequenciaa.png?raw=true)
 
 # Diagrama de Classe de Projeto
 
