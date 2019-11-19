@@ -32,7 +32,7 @@ Pós-condição: "A alimentação é registrada e o cronometro é liberado para 
 
 5 - O empregado rural coloca o horário que acabou a alimentação, para ativar o cronometro que inicia a próxima alimentação.
 
-6 - O sistema recebe o horário e ativa o cronometro, em seguida retorna uma requisição de usuário para finalizar a alimentação.
+6 - O sistema recebe o horário e ativa o cronometro.
 
 7 - o empregado rural finaliza a alimentação, colocando o nome de usuário e confirmando.
 
