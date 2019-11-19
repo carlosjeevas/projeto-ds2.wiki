@@ -54,5 +54,5 @@ Pós-condição: "A alimentação é registrada e o cronometro é liberado para 
 
 # Diagrama de Classe de Projeto
 
-![](https://github.com/igorsilva226/project/blob/master/Diagrama%20de%20classe%20UML%20(5).png?raw=true)
+![](https://github.com/carlosjeevas/projeto-ds2/blob/master/classe.png?raw=true)
 
